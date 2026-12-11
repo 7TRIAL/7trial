@@ -3,5 +3,5 @@
 
 ## $\color{white}\text{ i really like adam murray this is a wip btw}$ <br> 
 
-<img width="500" height="370" alt="3B5946ED-EE25-4336-9456-E3401A009529" src="https://github.com/user-attachments/assets/b266c835-9279-47d8-b238-cd7e77c47a85" />
 
+<img width="540" height="336" alt="964329A6-1728-4595-B0AF-E76C3C553356" src="https://github.com/user-attachments/assets/3b0a1f04-282c-4f15-80ff-179361f008e2" />
