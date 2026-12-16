@@ -52,24 +52,24 @@ ${{\color{#2D4339}\texttt{him}}}$
     <details>
       <summary>$\color{#B47964}\text{things}$ $\color{#715E4F}\text{of}$ $\color{#2D4339}\text{interest}$</summary>
       <br>
-      $\color{#B47964}\text{Movies}$ $\color{#715E4F}\text{/ TV}$ $\color{#2D4339}\text{Shows:}$ <br>
-      $\color{#B47964}\text{- American}$ $\color{#715E4F}\text{Horror}$ $\color{#2D4339}\text{Story}$ <br>
-      $\color{#B47964}\text{-}$ $\color{#2D4339}\text{Hannibal}$ <br>
-      $\color{#B47964}\text{- Natural}$ $\color{#715E4F}\text{Born}$ $\color{#2D4339}\text{Killers}$ <br>
-      $\color{#B47964}\text{- Scream}$ $\color{#2D4339}\text{(1996)}$ <br>
-      $\color{#B47964}\text{- Scary}$ $\color{#A3735F}\text{Stories}$ $\color{#926C59}\text{to}$ $\color{#715E4F}\text{Tell}$ $\color{#60584A}\text{in}$ $\color{#4F5144}\text{the}$ $\color{#2D4339}\text{Dark}$ <br>
-      $\color{#B47964}\text{-}$ $\color{#2D4339}\text{Supernatural}$ <br>
-      $\color{#B47964}\text{- The}$ $\color{#715E4F}\text{Walking}$ $\color{#2D4339}\text{Dead}$ <br>
-      $\color{#B47964}\text{- Zero}$ $\color{#2D4339}\text{Day}$ <br><br>
-      $\color{#B47964}\text{Web}$ $\color{#2D4339}\text{Series:}$ <br>
-      $\color{#B47964}\text{-}$ $\color{#2D4339}\text{EverymanHYBRID}$ <br>
-      $\color{#B47964}\text{- The}$ $\color{#715E4F}\text{Mandela}$ $\color{#2D4339}\text{Catalogue}$ <br><br>
-      $\color{#715E4F}\text{Games:}$ <br>
-      $\color{#B47964}\text{- Cry}$ $\color{#715E4F}\text{of}$ $\color{#2D4339}\text{Fear}$ <br>
-      $\color{#B47964}\text{- DOOM}$ $\color{#2D4339}\text{(1993)}$ <br>
-      $\color{#B47964}\text{- Hotline}$ $\color{#2D4339}\text{Miami}$ <br>
-      $\color{#B47964}\text{- No,}$ $\color{#926C59}\text{I'm}$ $\color{#715E4F}\text{Not}$ $\color{#4F5144}\text{a}$ $\color{#2D4339}\text{Human}$ <br>
-      $\color{#B47964}\text{- Resident}$ $\color{#2D4339}\text{Evil}$
+      $\color{#B47964}\text{Movies}$ $\color{#715E4F}\text{/ TV}$ $\color{#2D4339}\text{Shows}$ <br><br>
+      $\color{#B47964}\text{American}$ $\color{#715E4F}\text{Horror}$ $\color{#2D4339}\text{Story}$ <br>
+      $\color{#715E4F}\text{Hannibal}$ <br>
+      $\color{#B47964}\text{Natural}$ $\color{#715E4F}\text{Born}$ $\color{#2D4339}\text{Killers}$ <br>
+      $\color{#B47964}\text{Scream}$ $\color{#2D4339}\text{(1996)}$ <br>
+      $\color{#B47964}\text{Scary}$ $\color{#A3735F}\text{Stories}$ $\color{#926C59}\text{to}$ $\color{#715E4F}\text{Tell}$ $\color{#60584A}\text{in}$ $\color{#4F5144}\text{the}$ $\color{#2D4339}\text{Dark}$ <br>
+      $\color{#715E4F}\text{Supernatural}$ <br>
+      $\color{#B47964}\text{The}$ $\color{#715E4F}\text{Walking}$ $\color{#2D4339}\text{Dead}$ <br>
+      $\color{#B47964}\text{Zero}$ $\color{#2D4339}\text{Day}$ <br><br>
+      $\color{#B47964}\text{Web}$ $\color{#2D4339}\text{Series}$ <br><br>
+      $\color{#715E4F}\text{EverymanHYBRID}$ <br>
+      $\color{#B47964}\text{The}$ $\color{#715E4F}\text{Mandela}$ $\color{#2D4339}\text{Catalogue}$ <br><br>
+      $\color{#715E4F}\text{Games}$ <br><br>
+      $\color{#B47964}\text{Cry}$ $\color{#715E4F}\text{of}$ $\color{#2D4339}\text{Fear}$ <br>
+      $\color{#B47964}\text{DOOM}$ $\color{#2D4339}\text{(1993)}$ <br>
+      $\color{#B47964}\text{Hotline}$ $\color{#2D4339}\text{Miami}$ <br>
+      $\color{#B47964}\text{No,}$ $\color{#926C59}\text{I'm}$ $\color{#715E4F}\text{Not}$ $\color{#4F5144}\text{a}$ $\color{#2D4339}\text{Human}$ <br>
+      $\color{#B47964}\text{Resident}$ $\color{#2D4339}\text{Evil}$
       <br><br>
     </details>
     <br>
