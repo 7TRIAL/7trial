@@ -53,7 +53,7 @@ ${{\color{#2D4339}\texttt{offtab}}}$
       $\color{#B47964}\text{C+H, though}$ $\color{#926C59}\text{I might}$ $\color{#715E4F}\text{not always}$ $\color{#4F5144}\text{say}$ $\color{#2D4339}\text{yes.}$ <br><br>
       $\color{#B47964}\text{Anyway, that's}$ $\color{#926C59}\text{about all}$ $\color{#715E4F}\text{I've got}$ $\color{#4F5144}\text{for now.}$ $\color{#2D4339}\text{I'll probably}$ <br>
       $\color{#B47964}\text{add more}$ $\color{#926C59}\text{whenever something}$ $\color{#715E4F}\text{comes to}$ $\color{#4F5144}\text{mind. Quite}$ $\color{#2D4339}\text{the introduction,}$ <br>
-      $\color{#B47964}\text{isn't}$ $\color{#2D4339}\text{it}$ 😭
+      $\color{#B47964}\text{isn't}$ $\color{#2D4339}\text{it}$ 
       <br><br>
     </details>
     <br>
