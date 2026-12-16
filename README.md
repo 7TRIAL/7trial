@@ -5,16 +5,16 @@
 
 <p>
 ${{\color{#8E513F}\texttt{wip}}}$
-${{\color{#4A352E}\texttt{wip}}}$
-${{\color{#8E513F}\texttt{wip}}}$
+${{\color{#774839}\texttt{wip}}}$
+${{\color{#613E34}\texttt{wip}}}$
 ${{\color{#4A352E}\texttt{wip}}}$
 <br><br>
 ${{\color{#8E513F}\texttt{wip}}}$
-${{\color{#4A352E}\texttt{wip}}}$
+${{\color{#7D4A3B}\texttt{wip}}}$
 &nbsp;&nbsp;&nbsp;&nbsp;
-${{\color{#8E513F}\texttt{wip}}}$
+${{\color{#6C4337}\texttt{wip}}}$
+${{\color{#5B3C32}\texttt{wip}}}$
 ${{\color{#4A352E}\texttt{wip}}}$
-${{\color{#8E513F}\texttt{wip}}}$
 </p>
 
 <br>
@@ -25,16 +25,16 @@ ${{\color{#8E513F}\texttt{wip}}}$
     <details>
       <summary>$\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$</summary>
       <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#5B3C32}\text{wip}$ $\color{#4A352E}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#5B3C32}\text{wip}$ $\color{#4A352E}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#5B3C32}\text{wip}$ $\color{#4A352E}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#5B3C32}\text{wip}$ $\color{#4A352E}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#5B3C32}\text{wip}$ $\color{#4A352E}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#5B3C32}\text{wip}$ $\color{#4A352E}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#5B3C32}\text{wip}$ $\color{#4A352E}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#5B3C32}\text{wip}$ $\color{#4A352E}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#5B3C32}\text{wip}$ $\color{#4A352E}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#5B3C32}\text{wip}$ $\color{#4A352E}\text{wip}$
       <br><br>
     </details>
     <br>
@@ -61,31 +61,31 @@ ${{\color{#8E513F}\texttt{wip}}}$
     <details>
       <summary>$\color{#4A352E}\text{wip}$</summary>
       <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{/}$ $\color{#4A352E}\text{wip}$ <br><br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{\&}$ $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{(wip)}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{(wip)}$ <br> 
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{(wip)}$ $\color{#8E513F}\text{(wip)}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#5B3C32}\text{/}$ $\color{#4A352E}\text{wip}$ <br><br>
+      $\color{#8E513F}\text{wip}$ $\color{#6C4337}\text{\&}$ $\color{#4A352E}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#5B3C32}\text{wip}$ $\color{#4A352E}\text{(wip)}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#4A352E}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#5B3C32}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#4A352E}\text{(wip)}$ <br> 
+      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{(wip)}$ $\color{#4A352E}\text{(wip)}$ <br>
       $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{(wip)}$ <br>
+      $\color{#6C4337}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#864E3D}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#613E34}\text{wip}$ $\color{#5B3C32}\text{wip}$ $\color{#4A352E}\text{wip}$ <br>
+      $\color{#6C4337}\text{wip}$ <br>
+      $\color{#6C4337}\text{wip}$ <br>
       $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ <br>
-      $\color{#4A352E}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ <br>
-      $\color{#4A352E}\text{wip}$ <br>
       $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{(wip)}$ <br><br>
       $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{(wip)}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{(wip)}$ <br><br>
-      $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{(wip)}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#5B3C32}\text{wip}$ $\color{#4A352E}\text{(wip)}$ <br>
+      $\color{#6C4337}\text{wip}$ $\color{#4A352E}\text{(wip)}$ <br><br>
+      $\color{#6C4337}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#4A352E}\text{(wip)}$ <br>
       $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{wip}$ <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#8E513F}\text{(wip)}$ <br>
+      $\color{#6C4337}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#7D4A3B}\text{wip}$ $\color{#6C4337}\text{wip}$ $\color{#5B3C32}\text{wip}$ $\color{#4A352E}\text{wip}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$ $\color{#4A352E}\text{(wip)}$ <br>
       $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$  <br>
-      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{(wip)}$ $\color{#8E513F}\text{(wip)}$ <br>
+      $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{(wip)}$ $\color{#4A352E}\text{(wip)}$ <br>
       $\color{#8E513F}\text{wip}$ $\color{#4A352E}\text{wip}$
       <br><br>
     </details>
