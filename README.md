@@ -2,8 +2,6 @@
 
 <img width="400" height="400" alt="IMG_2104" src="https://github.com/user-attachments/assets/928a06db-eab6-4eb2-8873-614fee69fa52" />
 
-
-
 <p>
 ${{\color{#B47964}\texttt{he}}}$
 ${{\color{#715E4F}\texttt{/}}}$
@@ -46,8 +44,7 @@ ${{\color{#2D4339}\texttt{him}}}$
       $\color{#B47964}\text{just do}$ $\color{#926C59}\text{my own}$ $\color{#715E4F}\text{thing. Feel}$ $\color{#4F5144}\text{free to}$ $\color{#2D4339}\text{ask for}$ <br>
       $\color{#B47964}\text{C+H, though}$ $\color{#926C59}\text{I might}$ $\color{#715E4F}\text{not always}$ $\color{#4F5144}\text{say}$ $\color{#2D4339}\text{yes.}$ <br><br>
       $\color{#B47964}\text{Anyway, that's}$ $\color{#926C59}\text{about all}$ $\color{#715E4F}\text{I've got}$ $\color{#4F5144}\text{for now.}$ $\color{#2D4339}\text{I'll probably}$ <br>
-      $\color{#B47964}\text{add more}$ $\color{#926C59}\text{whenever something}$ $\color{#715E4F}\text{comes to}$ $\color{#4F5144}\text{mind. Quite}$ $\color{#2D4339}\text{the introduction,}$ <br>
-      $\color{#B47964}\text{isn't}$ $\color{#2D4339}\text{it}$ 
+      $\color{#B47964}\text{add more}$ $\color{#715E4F}\text{whenever something}$ $\color{#2D4339}\text{comes to mind.}$
       <br><br>
     </details>
     <br>
