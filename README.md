@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="400" height="400" alt="IMG_2104" src="https://github.com/user-attachments/assets/928a06db-eab6-4eb2-8873-614fee69fa52" />
+<img width="400" height="400" alt="IMG_2104" src="https://github.com" />
 
 <p>
 ${{\color{#B47964}\texttt{he}}}$
@@ -42,9 +42,7 @@ ${{\color{#2D4339}\texttt{him}}}$
       $\color{#B47964}\text{I go}$ $\color{#926C59}\text{by quite}$ $\color{#715E4F}\text{a few}$ $\color{#4F5144}\text{names, but}$ $\color{#2D4339}\text{Cal or}$ <br>
       $\color{#B47964}\text{Habit works}$ $\color{#926C59}\text{just fine.}$ $\color{#715E4F}\text{I'm 18,}$ $\color{#4F5144}\text{a dude,}$ $\color{#2D4339}\text{and usually}$ <br>
       $\color{#B47964}\text{just do}$ $\color{#926C59}\text{my own}$ $\color{#715E4F}\text{thing. Feel}$ $\color{#4F5144}\text{free to}$ $\color{#2D4339}\text{ask for}$ <br>
-      $\color{#B47964}\text{C+H, though}$ $\color{#926C59}\text{I might}$ $\color{#715E4F}\text{not always}$ $\color{#4F5144}\text{say}$ $\color{#2D4339}\text{yes.}$ <br><br>
-      $\color{#B47964}\text{Anyway, that's}$ $\color{#926C59}\text{about all}$ $\color{#715E4F}\text{I've got}$ $\color{#4F5144}\text{for now.}$ $\color{#2D4339}\text{I'll probably}$ <br>
-      $\color{#B47964}\text{add more}$ $\color{#715E4F}\text{whenever something}$ $\color{#2D4339}\text{comes to mind.}$
+      $\color{#B47964}\text{C+H, though}$ $\color{#926C59}\text{I might}$ $\color{#715E4F}\text{not always}$ $\color{#4F5144}\text{say}$ $\color{#2D4339}\text{yes.}$
       <br><br>
     </details>
     <br>
