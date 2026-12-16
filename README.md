@@ -1,6 +1,7 @@
 <div align="center">
 
-<img width="400" height="400" alt="IMG_2104" src="https://github.com" />
+<img width="600" height="600" alt="IMG_2104" src="https://github.com/user-attachments/assets/422f93c3-ee91-4b11-bfc9-669e4b1c270f" />
+
 
 <p>
 ${{\color{#B47964}\texttt{he}}}$
